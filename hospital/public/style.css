@@ -1,0 +1,92 @@
+/* style.css */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+}
+
+.container {
+  width: 65%;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.form-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.form-row input {
+  padding: 10px;
+  width: 180px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button.add {
+  background: #007bff;
+  color: white;
+}
+
+button.edit {
+  background: #28a745;
+  color: white;
+}
+
+button.delete {
+  background: #dc3545;
+  color: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+th {
+  background: #f8f9fa;
+}
+
+td {
+  border-bottom: 1px solid #ddd;
+}
+
+/* make last column narrow */
+th:last-child,
+td:last-child {
+  width: 160px;
+}
+
+/* center buttons tightly */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
